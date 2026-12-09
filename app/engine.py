@@ -47,7 +47,7 @@ def _model():
         ("tfidf", TfidfVectorizer(ngram_range=(1, 2), stop_words="english")),
         ("classifier", LogisticRegression(max_iter=1000, random_state=42)),
     ])
-    model.fit(x, y)
+    model.fit(y, x)
     return model
 
 ROLE_MODEL = _model()
