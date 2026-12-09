@@ -1,0 +1,9 @@
+id,title,company,role,description,skills
+1,Junior Python Developer,Sample Technology Labs,python developer,"Build Python APIs, automate workflows and maintain backend services",python|fastapi|sql|git
+2,Java Developer Trainee,Sample Software Works,java developer,"Develop Java applications using object oriented programming and REST services",java|sql|git|maven
+3,Data Analyst Intern,Sample Analytics Studio,data analyst,"Prepare reports, query relational databases and build dashboards",sql|python|data analysis|power bi
+4,Machine Learning Associate,Sample AI Labs,machine learning engineer,"Prepare datasets, train machine learning models and evaluate NLP systems",python|machine learning|nlp|sql
+5,Frontend Developer Intern,Sample Web Studio,frontend developer,"Build responsive web interfaces and accessible user experiences",html|css|javascript|react|git
+6,Python Data Automation Trainee,Sample Digital Services,python developer,"Use Python and pandas to automate data processing and reporting",python|pandas|sql|git
+7,Backend Engineer Intern,Sample Cloud Systems,python developer,"Create backend endpoints, validate data and write automated tests",python|fastapi|docker|sql
+8,Graduate Java Engineer,Sample Enterprise Tech,java developer,"Work on Java backend modules, database queries and unit tests",java|sql|git|docker
